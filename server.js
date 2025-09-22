@@ -38,5 +38,5 @@ app.post("/compress", upload.single("image"), async (req, res) => {
 // Run server
 const PORT = 4000;
 app.listen(PORT, () => {
-  console.log(`✅ Backend running on http://localhost:${PORT}`);
+  console.log(`✅ Backend running on https://backend-my-app-yif1.onrender.com/compress`);
 });
